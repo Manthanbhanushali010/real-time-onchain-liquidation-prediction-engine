@@ -1,0 +1,10 @@
+.env
+.env.*
+ssl/
+__pycache__/
+*.pyc
+.venv/
+frontend/node_modules/
+logs/
+*-data/
+models/*.onnx
